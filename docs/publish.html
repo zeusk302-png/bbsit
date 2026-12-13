@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="description" content="IT경영과 웹서비스 수업 교안. GitHub 가입부터 첫 배포까지">
+<title>GitHub 가입부터 첫 배포까지 | IT경영과 실습실</title>
+<link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css">
+</head><body class="shop" id="top">
+<a class="skip" href="#main">본문으로 이동</a>
+<header id="bar"><div class="wrap top"><a class="brand" href="index.html"><img src="assets/mark.svg" width="36" height="36" alt="">IT경영과 실습실</a>
+<nav aria-label="주 메뉴"><a href="index.html">수업 홈</a><a href="publish.html" aria-current="page">가입과 배포</a><a href="library.html">참고 자료</a><a href="teacher.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H3ZM8 21l4-4 4 4M7 9h5m-5 4h9"/></svg>강사용 지도안</a></nav></div></header>
+<main class="wrap" id="main"><div class="spread"><aside aria-label="교안 목차"><nav aria-label="이 페이지의 내용"><strong>이 페이지의 내용</strong><a href="#github"><small>01</small><span>GitHub에 처음 가입하기</span></a><a href="#repo"><small>02</small><span>내 작품을 보관할 저장소 만들기</span></a><a href="#connect"><small>03</small><span>Vercel 가입과 GitHub 연결 구분하기</span></a><a href="#file"><small>04</small><span>Canvas 결과를 index.html로 저장하기</span></a><a href="#upload"><small>05</small><span>저장소에 올리고 첫 커밋 남기기</span></a><a href="#vercel"><small>06</small><span>기본 경로 · Vercel로 배포하기</span></a><a href="#pages"><small>07</small><span>대체 경로 · GitHub Pages로 배포하기</span></a><a href="#update"><small>08</small><span>수정한 내용을 같은 주소에 반영하기</span></a></nav></aside><article class="text"><div class="heading"><h1>GitHub 가입부터 첫 배포까지</h1><div class="subline">두 학년 공통 · 화면을 보며 따라 하기</div><p>두 탭을 열고 한쪽에는 이 교안을, 다른 쪽에는 실습 사이트를 띄우세요. 캡처의 빨간 번호를 따라 실습 탭에서 클릭합니다. 화면에 나온 예시 이름 대신 내 계정과 저장소를 사용하세요.</p></div><nav class="path" aria-label="배포 방법별 순서" id="routes">
+<div><strong>공통 준비</strong><span><a href="#github">01 GitHub 가입</a> → <a href="#repo">02 저장소 만들기</a></span></div>
+<div><strong>Vercel</strong><span><a href="#connect">03 연결</a> → <a href="#file">04 파일 저장</a> → <a href="#upload">05 업로드</a> → <a href="#vercel">06 배포</a></span></div>
+<div><strong>GitHub Pages</strong><span><a href="#file">04 파일 저장</a> → <a href="#upload">05 업로드</a> → <a href="#pages">07 배포</a></span></div>
+<div><strong>배포 후</strong><span><a href="#update">08 수정과 오류 점검</a></span></div></nav>
+<section class="reading " id="github"><h2><span>01</span>GitHub에 처음 가입하기</h2>
+ <p class="opening">학교 Google 계정이 있어도 GitHub 계정은 따로 만들어야 합니다. 시작하기 전에 <a href="#signup-rules">가입 조건</a>과 학교의 외부 계정 연결 방침을 확인하세요.</p><figure class="walk" id="shot-signup">
+<figcaption><h3>GitHub 첫 화면 오른쪽 위에서 가입 시작하기</h3><a href="#credit-clim" class="byline" aria-label="GitHub 첫 화면 오른쪽 위에서 가입 시작하기 이미지 출처 ClimWeb">ClimWeb</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:610px">
+<img src="assets/guide/signup.png" width="1074" height="184" loading="lazy" alt="GitHub 첫 화면 오른쪽 위에서 가입 시작하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tr original" style="left:78.6778%;top:0.5435%;width:15.5493%;height:91.8478%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>에서 <strong>Sign up</strong>을 누릅니다. 이미 계정이 있으면 옆의 <strong>Sign in</strong>으로 로그인하고 <a href="#repo">02 저장소 만들기</a>로 이동하세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-google">
+<figcaption><h3>준비한 Google 계정으로 가입하기</h3><a href="#credit-clim" class="byline" aria-label="준비한 Google 계정으로 가입하기 이미지 출처 ClimWeb">ClimWeb</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:620px">
+<img src="assets/guide/google.png" width="1110" height="311" loading="lazy" alt="준비한 Google 계정으로 가입하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:9.4595%;top:47.9100%;width:81.6216%;height:20.5788%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><a href="https://github.com/signup" target="_blank" rel="noopener noreferrer">가입 화면</a>에서 <strong>Continue with Google</strong>을 누릅니다. 학교에서 연결을 허용한 본인 계정을 고른 뒤 안내를 따르세요. 아래쪽 이메일 가입 양식을 동시에 채울 필요는 없습니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-username">
+<figcaption><h3>주소에 들어갈 사용자명 정하기</h3><a href="#credit-clim" class="byline" aria-label="주소에 들어갈 사용자명 정하기 이미지 출처 ClimWeb">ClimWeb</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:620px">
+<img src="assets/guide/username.png" width="1110" height="240" loading="lazy" alt="주소에 들어갈 사용자명 정하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:9.5495%;top:27.9167%;width:81.4414%;height:31.6667%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Username</strong>이 보이면 영문과 숫자로 별명을 정합니다. 본명·학번·생년월일은 피하고 이미 쓰는 이름이면 다른 조합을 시도하세요.</div></li></ol>
+</figure>
+<p>Google 계정으로 진행했다면 <a href="#verify">본인 확인</a>으로 넘어갑니다. 이메일로 새로 가입하는 경우에만 아래 양식을 작성하세요.</p>
+<figure class="walk" id="shot-create">
+<figcaption><h3>이메일로 직접 가입하는 경우</h3><a href="#credit-clim" class="byline" aria-label="이메일로 직접 가입하는 경우 이미지 출처 ClimWeb">ClimWeb</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:620px">
+<img src="assets/guide/create.png" width="1110" height="278" loading="lazy" alt="이메일로 직접 가입하는 경우 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:9.5495%;top:52.1583%;width:81.4414%;height:34.5324%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>위쪽에 <strong>Email</strong>과 새 <strong>Password</strong>, 사용자명, 실제 거주 국가를 입력합니다. 필수 항목을 확인한 뒤 <strong>Create account</strong>를 누르세요. 상품 소식을 받는 체크박스는 선택 사항입니다.</div></li></ol>
+</figure>
+<p>학교 정책으로 가입이 막히면 다른 계정으로 우회하지 말고 선생님에게 알립니다.</p>
+<h3 id="verify">본인 확인이 나오면</h3>
+<p>화면의 안내에 따라 직접 인증합니다. 메일 인증이 필요하면 본인 받은편지함에서 GitHub 메일을 열고 그 화면에서 요구하는 확인 링크나 코드를 사용합니다. 비밀번호와 인증번호는 화면 공유를 끄고 본인만 입력합니다.</p>
+<p>프로필 메뉴에서 내 사용자명을 확인하세요. 인증 메일이 오지 않으면 스팸함을 확인하고 재전송합니다. 웹에서 커밋할 때 이메일을 숨기려면 GitHub 개인 설정의 <strong>Emails → Keep my email addresses private</strong>를 확인합니다.</p>
+<h3>Git, GitHub, 배포 서비스의 역할</h3>
+<p><strong>Git</strong>은 파일을 어떤 순서로 수정했는지 기록하는 도구입니다. <strong>GitHub</strong>는 파일과 그 변경 이력을 보관하는 온라인 서비스입니다. <strong>Vercel</strong>과 <strong>GitHub Pages</strong>는 보관한 웹 파일을 다른 사람이 방문할 수 있게 게시하는 서비스입니다. 이 수업은 브라우저에서 진행하므로 Git 프로그램이나 터미널을 설치할 필요가 없습니다.</p>
+<h3 id="signup-rules">가입 전에 알아둘 조건</h3>
+<p><a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#3-account-requirements" target="_blank" rel="noopener noreferrer">GitHub 약관</a>은 만 13세 이상을 요구하며 거주 국가에 더 높은 기준이 있으면 그 기준을 따릅니다. 학교 방침과 필요한 동의를 먼저 확인합니다. 개인 무료 계정은 한 사람당 하나만 사용합니다. 가입이 어려우면 본인의 HTML을 선생님에게 전달해 검증합니다. 다른 사람의 계정으로 로그인하지 않습니다. <a href="#shot-signup">가입 화면으로 돌아가기</a></p>
+<p class="reference"><a href="https://docs.github.com/ko/get-started/start-your-journey/creating-an-account-on-github" target="_blank" rel="noopener noreferrer">공식 안내 · 계정 만들기</a> · <a href="https://docs.github.com/ko/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address" target="_blank" rel="noopener noreferrer">커밋 이메일 설정</a></p>
+ <p class="test"><strong>핵심 확인</strong>가입 완료 기준은 GitHub에서 자신의 사용자명이 보이고 필요한 메일 인증을 마친 상태입니다. Google에 로그인한 것만으로는 부족합니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="repo"><h2><span>02</span>내 작품을 보관할 저장소 만들기</h2>
+ <p class="opening">저장소(Repository)는 프로젝트의 파일과 변경 이력을 한곳에 모은 공간입니다. 저장소에서 버전이 이어지는 줄을 브랜치(Branch)라고 합니다. 이번에는 기본 줄인 main 하나만 사용합니다.</p><figure class="walk" id="shot-new-repo">
+<figcaption><h3>오른쪽 위의 더하기 메뉴 열기</h3><a href="#credit-gh" class="byline" aria-label="오른쪽 위의 더하기 메뉴 열기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:490px">
+<img src="assets/guide/new-repo.png" width="732" height="250" loading="lazy" alt="오른쪽 위의 더하기 메뉴 열기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:40.1639%;top:5.6000%;width:14.7541%;height:25.2000%"><b>1</b></span><span aria-hidden="true" class="pin rm original" style="left:4.9180%;top:40.8000%;width:36.8852%;height:25.6000%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>로그인한 GitHub 화면 오른쪽 위의 <strong>+</strong>를 누릅니다.</div></li><li><span aria-hidden="true">2</span><div>맨 위 <strong>New repository</strong>를 누릅니다. 메뉴가 안 보이면 <a href="https://github.com/new" target="_blank" rel="noopener noreferrer">새 저장소 만들기</a>를 바로 여세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-repo-name">
+<figcaption><h3>내 계정과 저장소 이름 확인하기</h3><a href="#credit-gh" class="byline" aria-label="내 계정과 저장소 이름 확인하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:760px">
+<img src="assets/guide/repo-name.png" width="1528" height="267" loading="lazy" alt="내 계정과 저장소 이름 확인하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:5.5628%;top:55.4307%;width:15.2487%;height:23.9700%"><b>1</b></span><span aria-hidden="true" class="pin tr original" style="left:23.2984%;top:52.0599%;width:75.1309%;height:30.7116%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Owner</strong>가 내 GitHub 사용자명인지 확인합니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Repository name</strong>에 2학년은 <code>cookie-lab</code>, 1학년은 <code>wave-club</code>을 입력합니다. 초록색 <strong>is available</strong>은 사용할 수 있다는 뜻입니다.</div></li></ol>
+</figure>
+<p>설명란은 비워도 됩니다. 사용 중인 이름이라면 <code>wave-club-demo</code>처럼 바꿉니다. 이 경우 방문자 주소 끝에도 바꾼 이름이 들어갑니다.</p>
+<h3>공개 범위를 먼저 정합니다</h3>
+<p><strong>Public</strong>은 누구나 원본 파일과 변경 이력을 볼 수 있는 저장소입니다. 학교에서 공개를 허용하고 처음부터 수업용 가상 자료만 쓴다면 두 배포 방법을 모두 사용할 수 있습니다.</p>
+<p><strong>Private</strong>은 소유자와 권한이 있는 사람만 저장소를 볼 수 있습니다. 개인 소유의 비공개 저장소를 Vercel에 연결할 수도 있지만 배포된 사이트의 열람 권한은 별개입니다. 공개할 수 없는 정보가 있다면 게시를 보류합니다.</p>
+<figure class="walk" id="shot-repo-options">
+<figcaption><h3>공개 범위와 README를 정하고 저장소 만들기</h3><a href="#credit-intro" class="byline" aria-label="공개 범위와 README를 정하고 저장소 만들기 이미지 출처 An Introduction to R">An Introduction to R</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:760px">
+<img src="assets/guide/repo-options.png" width="810" height="417" loading="lazy" alt="공개 범위와 README를 정하고 저장소 만들기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm original" style="left:74.0741%;top:7.6739%;width:20.4938%;height:20.6235%"><b>1</b></span><span aria-hidden="true" class="pin lm original" style="left:81.1111%;top:31.6547%;width:11.1111%;height:14.1487%"><b>2</b></span><span aria-hidden="true" class="pin lm original" style="left:72.5926%;top:79.3765%;width:23.4568%;height:17.2662%"><b>3</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Choose visibility</strong>에서 공개가 허용된 가상 작품만 <strong>Public</strong>으로 설정합니다. GitHub Free에서 Pages를 쓸 때 필요한 선택입니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Add README</strong>를 <strong>On</strong>으로 켭니다. 다른 옵션은 기본값을 유지합니다.</div></li><li><span aria-hidden="true">3</span><div><strong>Create repository</strong>를 누릅니다. 새 저장소의 Code 화면이 열립니다.</div></li></ol>
+</figure>
+<h3>저장소 설정 한눈에 보기</h3>
+<div class="tablebox"><table><thead><tr><th>화면의 영어</th><th>이번 수업의 선택</th><th>이유</th></tr></thead><tbody>
+<tr><td>Owner</td><td>내 사용자명</td><td>직접 수정하고 배포 설정을 할 수 있는 소유자입니다.</td></tr>
+<tr><td>Repository name</td><td>2학년 <code>cookie-lab</code><br>1학년 <code>wave-club</code></td><td>Pages의 주소에도 들어갑니다. 짧은 영문 소문자와 하이픈이 편합니다.</td></tr>
+<tr><td>Description</td><td>비워 두거나 ‘수업용 가상 서비스’</td><td>반이나 학생 이름을 쓰지 않습니다.</td></tr>
+<tr><td>Visibility</td><td>공개 허용 시 Public</td><td>파일과 변경 이력을 볼 수 있는 사람을 정합니다.</td></tr>
+<tr><td>Add README</td><td>켜기</td><td>설명 파일이 생겨 처음부터 main과 파일 추가 메뉴를 찾기 쉽습니다.</td></tr></tbody></table></div>
+<p class="reference"><a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository" target="_blank" rel="noopener noreferrer">공식 안내 · 저장소 만들기</a></p>
+ <p class="test"><strong>핵심 확인</strong>Code 화면에서 내 사용자명과 저장소명, main, README.md를 확인합니다. 아직 방문자가 볼 웹페이지는 게시되지 않았습니다. Vercel을 사용하면 <a href="#connect">03 연결</a>로, GitHub Pages를 사용하면 <a href="#file">04 파일 저장</a>으로 갑니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="connect"><h2><span>03</span>Vercel 가입과 GitHub 연결 구분하기</h2>
+ <p class="opening">Vercel에서 GitHub 계정으로 로그인한 뒤, 어떤 저장소를 연결할지 따로 정합니다. 처음 연결할 때만 보이는 화면이 있으니 아래에서 내 화면과 같은 부분을 찾으세요.</p><p class="note"><strong>Vercel을 쓸 수 없으면</strong> 이 단계를 건너뛰고 <a href="#file">04 파일 저장</a>과 <a href="#upload">05 업로드</a>를 마친 뒤 <a href="#pages">GitHub Pages 경로</a>를 따릅니다. Vercel 가입 없이도 GitHub에서 공개할 수 있습니다.</p>
+<h3>수업에 맞는 계정 확인</h3>
+<p><a href="https://vercel.com/legal/terms" target="_blank" rel="noopener noreferrer">Vercel 약관 제1조</a>는 만 16세 이상을 요구하며 로그인 정보 공유를 금지합니다. 학년만으로 판단하지 않습니다. 이용 조건과 학교 방침을 충족하는 학생만 자기 계정으로 진행합니다. 수업은 가상 서비스 제작입니다. 실제 판매와 결제는 하지 않습니다.</p>
+<figure class="walk" id="shot-vercel-signup">
+<figcaption><h3>Vercel에 GitHub 계정으로 가입하기</h3><a href="#credit-live" class="byline" aria-label="Vercel에 GitHub 계정으로 가입하기 이미지 출처 Vercel 직접 캡처">Vercel 직접 캡처</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:550px">
+<img src="assets/guide/vercel-signup.png" width="480" height="360" loading="lazy" alt="Vercel에 GitHub 계정으로 가입하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:9.1667%;top:53.8889%;width:81.6667%;height:11.6667%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><a href="https://vercel.com/signup" target="_blank" rel="noopener noreferrer">Vercel 가입 화면</a>에서 GitHub 로고 옆 <strong>Continue with GitHub</strong>를 누릅니다. GitHub 가입 때 사용한 Google 버튼과 구분하세요.</div></li></ol>
+</figure>
+<p>이미 가입했다면 <a href="https://vercel.com/login" target="_blank" rel="noopener noreferrer">Log In</a>을 사용합니다. 가입 중에 사용 목적을 묻는다면 개인 비상업용 <strong>Hobby</strong>를 고르세요. 유료 결제나 진행할 수 없는 인증 화면이 나오면 멈추고 <a href="#file">04 파일 저장</a>부터 마친 뒤 GitHub Pages를 사용합니다.</p>
+<figure class="walk" id="shot-authorize">
+<figcaption><h3>GitHub에서 Vercel 로그인 승인하기</h3><a href="#credit-hugo" class="byline" aria-label="GitHub에서 Vercel 로그인 승인하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:560px">
+<img src="assets/guide/authorize.png" width="536" height="324" loading="lazy" alt="GitHub에서 Vercel 로그인 승인하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:50.9328%;top:62.9630%;width:41.0448%;height:9.8765%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>GitHub에 표시된 로그인 계정과 요청 앱이 <strong>Vercel</strong>인지, 요청하는 권한은 무엇인지 읽습니다. 동의할 때만 <strong>Authorize Vercel</strong>을 누릅니다. 이미 승인했다면 이 화면이 생략될 수 있습니다.</div></li></ol>
+</figure>
+<p>저장소 목록에 이미 내 작품이 보인다면 <a href="#file">04 파일 저장</a>으로 갑니다. 목록이 보이지 않으면 아래에서 현재 화면에 해당하는 부분을 따라 하세요.</p>
+<figure class="walk" id="shot-new-project">
+<figcaption><h3>대시보드에서 새 프로젝트 열기</h3><a href="#credit-hugo" class="byline" aria-label="대시보드에서 새 프로젝트 열기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:248px">
+<img src="assets/guide/new-project.png" width="166" height="158" loading="lazy" alt="대시보드에서 새 프로젝트 열기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:12.6506%;top:9.4937%;width:77.1084%;height:25.3165%"><b>1</b></span><span aria-hidden="true" class="pin bl" style="left:16.8675%;top:46.2025%;width:67.4699%;height:25.3165%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>대시보드 오른쪽 위 <strong>Add New…</strong>를 엽니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Project</strong>를 선택합니다. 메뉴가 다르면 <a href="https://vercel.com/new" target="_blank" rel="noopener noreferrer">New Project</a>를 바로 엽니다. 이미 저장소 목록이 보이면 앱 설치 단계는 건너뜁니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-provider">
+<figcaption><h3>Git 제공 업체를 묻는 화면이 나오면</h3><a href="#credit-hugo" class="byline" aria-label="Git 제공 업체를 묻는 화면이 나오면 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:455px">
+<img src="assets/guide/provider.png" width="362" height="245" loading="lazy" alt="Git 제공 업체를 묻는 화면이 나오면 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:5.8011%;top:35.1020%;width:88.9503%;height:17.1429%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>저장소가 있는 <strong>Continue with GitHub</strong>를 선택합니다. 로그인할 때 승인한 GitHub 계정과 같은 계정인지 확인하세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-install">
+<figcaption><h3>저장소 목록 대신 설치 안내가 보인다면</h3><a href="#credit-hugo" class="byline" aria-label="저장소 목록 대신 설치 안내가 보인다면 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:440px">
+<img src="assets/guide/install.png" width="364" height="160" loading="lazy" alt="저장소 목록 대신 설치 안내가 보인다면 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:35.9890%;top:58.1250%;width:28.2967%;height:26.2500%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Import Git Repository</strong>에서 GitHub를 선택합니다. 앱 설치 안내가 나오면 <strong>Install</strong>을 눌러 허용할 저장소를 정하는 화면으로 갑니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-owner">
+<figcaption><h3>설치할 계정을 물으면 내 계정 선택하기</h3><a href="#credit-hugo" class="byline" aria-label="설치할 계정을 물으면 내 계정 선택하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:560px">
+<img src="assets/guide/owner.png" width="548" height="219" loading="lazy" alt="설치할 계정을 물으면 내 계정 선택하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tr" style="left:3.8321%;top:41.5525%;width:92.7007%;height:24.6575%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Install Vercel</strong> 아래에서 저장소를 만든 <strong>개인 계정</strong>을 선택합니다. 그림의 첫 줄은 문서 작성자의 예시입니다. 어느 줄에 있든 <a href="#shot-repo-name">Owner에서 확인한 내 사용자명</a>을 찾으세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-select-repo">
+<figcaption><h3>수업용 저장소 한 개만 선택하기</h3><a href="#credit-hugo" class="byline" aria-label="수업용 저장소 한 개만 선택하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:615px">
+<img src="assets/guide/select-repo.png" width="549" height="320" loading="lazy" alt="수업용 저장소 한 개만 선택하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm" style="left:7.6503%;top:43.4375%;width:36.4299%;height:9.3750%"><b>1</b></span><span aria-hidden="true" class="pin lm" style="left:12.5683%;top:60.3125%;width:34.6084%;height:10.0000%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Only select repositories</strong>를 고릅니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Select repositories</strong>에서 <code>cookie-lab</code> 또는 <code>wave-club</code>을 검색해 선택합니다. 아래의 <strong>Selected 1 repository</strong>와 내 저장소 이름을 확인합니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-allow-repo">
+<figcaption><h3>선택한 저장소의 접근 권한 저장하기</h3><a href="#credit-hugo" class="byline" aria-label="선택한 저장소의 접근 권한 저장하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:560px">
+<img src="assets/guide/allow-repo.png" width="549" height="278" loading="lazy" alt="선택한 저장소의 접근 권한 저장하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:8.1967%;top:60.4317%;width:16.3934%;height:11.5108%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>위쪽 권한 목록과 선택한 저장소를 다시 확인한 후 <strong>Install</strong>을 누릅니다. 이미 설치했던 앱을 수정할 때는 <strong>Save</strong>가 보일 수 있습니다.</div></li></ol>
+</figure>
+<p>Vercel로 돌아가 내 저장소를 검색합니다. 이미 앱을 설치했다면 <strong>Configure GitHub App</strong>이나 권한 설정에서 수업용 저장소를 추가합니다.</p>
+<p>파일을 올리기 전이라면 목록에 저장소가 보일 때 잠시 멈춥니다. README만 있는 상태에서 배포하면 첫 화면을 찾을 수 없습니다. 파일까지 올렸다면 <a href="#vercel">06 배포</a>에서 이어서 진행합니다.</p>
+<p class="reference"><a href="https://vercel.com/docs/accounts" target="_blank" rel="noopener noreferrer">공식 안내 · Vercel 계정</a> · <a href="https://vercel.com/docs/git/vercel-for-github" target="_blank" rel="noopener noreferrer">GitHub 연동</a> · <a href="https://docs.github.com/en/apps/using-github-apps/installing-a-github-app-from-a-third-party" target="_blank" rel="noopener noreferrer">저장소 범위 선택</a></p>
+ <p class="test"><strong>핵심 확인</strong>두 서비스에 로그인했는데 다른 저장소만 보인다면 GitHub 앱에서 허용한 저장소 목록과 현재 로그인한 계정을 먼저 확인합니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="file"><h2><span>04</span>Canvas 결과를 index.html로 저장하기</h2>
+ <p class="opening">브라우저에 보이는 그림이나 설명문만으로는 파일을 배포할 수 없습니다. 브라우저가 읽을 수 있는 HTML 원문을 가져와 한 파일로 저장합니다. index.html은 방문자가 폴더 주소만 열었을 때 기본으로 찾는 문서 이름입니다.</p><h3>첫 파일을 만들기 전에</h3>
+<p>바탕 화면에 빈 폴더를 만들고 저장소와 같은 이름을 붙입니다. 하나의 페이지를 만들기 위해 별도 설치가 필요하다는 안내가 나왔다면 아래처럼 다시 요청합니다.</p>
+<pre>이 페이지를 메모장으로 저장한 뒤 브라우저에서 바로 열 수 있게 만들어 줘.
+HTML, CSS, JavaScript를 한 파일에 넣고 별도 설치나 빌드 없이 실행되게 해 줘.
+외부 사진과 외부 라이브러리를 제외하고, 완성된 HTML 코드 전체를 보여 줘.</pre>
+<h3>Windows 메모장에서 저장하는 순서</h3>
+<ol>
+<li>Canvas에서 코드 보기를 엽니다. <code>&lt;!doctype html&gt;</code>부터 마지막 <code>&lt;/html&gt;</code>까지 선택해 복사합니다. 답변 설명이나 코드 바깥의 백틱 세 개는 제외합니다.</li>
+<li>메모장을 열어 붙여 넣고 <strong>파일 → 다른 이름으로 저장</strong>을 선택합니다. 폴더는 방금 만든 내 작품 폴더로 지정합니다.</li>
+</ol>
+<figure class="walk" id="shot-save-file">
+<figcaption><h3>파일 이름과 파일 형식 정하기</h3><a href="#credit-win" class="byline" aria-label="파일 이름과 파일 형식 정하기 이미지 출처 Code2care">Code2care</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:690px">
+<img src="assets/guide/save-file.png" width="765" height="126" loading="lazy" alt="파일 이름과 파일 형식 정하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tr" style="left:24.7059%;top:17.4603%;width:26.7974%;height:36.5079%"><b>1</b></span><span aria-hidden="true" class="pin br" style="left:24.7059%;top:57.1429%;width:35.9477%;height:36.5079%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>파일 이름</strong>에 소문자로 <code>index.html</code>을 입력합니다.</div></li><li><span aria-hidden="true">2</span><div><strong>파일 형식</strong>은 <strong>모든 파일 (*.*)</strong>을 선택합니다. 텍스트 문서 형식을 그대로 두면 끝에 .txt가 붙을 수 있습니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-save-encoding">
+<figcaption><h3>한글 인코딩을 확인하고 파일 저장하기</h3><a href="#credit-win" class="byline" aria-label="한글 인코딩을 확인하고 파일 저장하기 이미지 출처 Code2care">Code2care</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:660px">
+<img src="assets/guide/save-encoding.png" width="880" height="112" loading="lazy" alt="한글 인코딩을 확인하고 파일 저장하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tr" style="left:16.5909%;top:34.8214%;width:34.0909%;height:41.0714%"><b>1</b></span><span aria-hidden="true" class="pin br" style="left:53.6364%;top:34.8214%;width:19.5455%;height:42.8571%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>인코딩</strong>은 한글이 깨지지 않도록 <strong>UTF-8</strong>을 선택합니다.</div></li><li><span aria-hidden="true">2</span><div>작품 폴더가 맞으면 <strong>저장</strong>을 누릅니다.</div></li></ol>
+</figure>
+<h3>파일을 열기 전 확인할 점</h3>
+<ol>
+<li>파일 탐색기에서 보기 메뉴의 파일 확장명 표시를 켭니다. <code>Index.html</code>, <code>index.html.txt</code>, <code>index (1).html</code>처럼 저장되지 않았는지 확인합니다.</li>
+<li>파일을 더블클릭하거나 브라우저로 연결해 열어 봅니다. 수정할 때는 메모장으로 다시 열어 저장한 다음 브라우저에서 새로고침합니다.</li>
+</ol>
+<h3>폴더 안의 올바른 모습</h3>
+<pre><code>cookie-lab/
+└── index.html</code></pre>
+<p>한 파일로 만들었으면 위 구조만으로 충분합니다. 다른 파일을 참조했다면 그 파일도 빠짐없이 올려야 합니다. 내 컴퓨터에서만 열리는 <code>C:\Users\…</code> 같은 절대 경로는 친구의 기기에서 작동하지 않습니다.</p>
+<p>Canvas가 제한되는 경우 <a href="lab/cookie.txt" download>쿠키 가게 소스</a> 또는 <a href="lab/band.txt" download>밴드 소개 소스</a>에서 시작합니다. 내려받은 텍스트를 열고 가게나 동아리 소개를 바꾼 뒤 같은 순서로 저장합니다.</p>
+ <p class="test"><strong>핵심 확인</strong>주소에 file:///가 보이면 파일 저장과 로컬 시험을 마친 것입니다. 이 경로를 친구에게 보내도 친구의 컴퓨터에 내 파일은 없습니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="upload"><h2><span>05</span>저장소에 올리고 첫 커밋 남기기</h2>
+ <p class="opening">커밋(Commit)은 어떤 파일을 어떻게 바꿨는지 설명을 붙여 한 버전으로 기록하는 일입니다. 인터넷에 파일을 보낸 다음 그 변경을 확정해야 합니다.</p><h3>공개하기 전에 확인할 자료</h3>
+<p>가상의 상호나 동아리, 허용된 그림과 연습용 가격만 씁니다. 학생 이름·사진·연락처·비밀번호·인증 키·설문 편집 주소·응답 원본은 올리지 않습니다. 나중에 파일을 고쳐도 이전 커밋에 원본이 남을 수 있습니다.</p>
+<p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> 오른쪽 위 프로필 메뉴의 <strong>Your repositories</strong>에서 수업 저장소를 엽니다. <strong>Code</strong>에서 <code>main</code>을 확인하고 다른 폴더로 들어가지 않은 상태에서 시작합니다.</p>
+<figure class="walk" id="shot-add-file">
+<figcaption><h3>Code 화면에서 파일 올리기 메뉴 열기</h3><a href="#credit-gh" class="byline" aria-label="Code 화면에서 파일 올리기 메뉴 열기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:540px">
+<img src="assets/guide/add-file.png" width="570" height="256" loading="lazy" alt="Code 화면에서 파일 올리기 메뉴 열기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:23.5088%;top:13.2812%;width:33.6842%;height:25.0000%"><b>1</b></span><span aria-hidden="true" class="pin lm original" style="left:27.3684%;top:72.6562%;width:40.0000%;height:23.4375%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>초록색 Code 왼쪽의 <strong>Add file</strong>을 누릅니다.</div></li><li><span aria-hidden="true">2</span><div>메뉴 아래쪽 <strong>Upload files</strong>를 선택합니다. 빈 저장소라면 <strong>uploading an existing file</strong> 링크를 눌러도 됩니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-choose">
+<figcaption><h3>내 컴퓨터에서 index.html 고르기</h3><a href="#credit-cb" class="byline" aria-label="내 컴퓨터에서 index.html 고르기 이미지 출처 CollectionBuilder">CollectionBuilder</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:640px">
+<img src="assets/guide/choose.png" width="580" height="201" loading="lazy" alt="내 컴퓨터에서 index.html 고르기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm" style="left:40.5172%;top:63.1841%;width:23.4483%;height:12.4378%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>파란색 <strong>choose your files</strong>를 누르고 작품 폴더 안의 <code>index.html</code> 한 개를 선택한 뒤 <strong>열기</strong>를 누릅니다. 폴더나 ZIP 전체를 올리지 않습니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-commit-msg">
+<figcaption><h3>파일 이름을 확인하고 변경 이유 적기</h3><a href="#credit-intro" class="byline" aria-label="파일 이름을 확인하고 변경 이유 적기 이미지 출처 An Introduction to R">An Introduction to R</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:575px">
+<img src="assets/guide/commit-msg.png" width="482" height="145" loading="lazy" alt="파일 이름을 확인하고 변경 이유 적기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm original" style="left:2.0747%;top:51.0345%;width:78.6307%;height:43.4483%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>파일 목록에 <code>index.html</code>이 보이면 <strong>Commit changes</strong> 아래 첫 칸에 ‘첫 예약 화면 완성’처럼 변경 내용을 적습니다. 화면에 따라 이 칸은 페이지 아래쪽이나 별도 창에 나타납니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-commit">
+<figcaption><h3>변경 내용을 확정해 첫 버전 남기기</h3><a href="#credit-intro" class="byline" aria-label="변경 내용을 확정해 첫 버전 남기기 이미지 출처 An Introduction to R">An Introduction to R</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:575px">
+<img src="assets/guide/commit.png" width="482" height="163" loading="lazy" alt="변경 내용을 확정해 첫 버전 남기기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm original" style="left:0.4149%;top:0.6135%;width:59.7510%;height:23.9264%"><b>1</b></span><span aria-hidden="true" class="pin tl original" style="left:63.9004%;top:57.0552%;width:35.8921%;height:41.1043%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>브랜치 선택지가 보이고 직접 반영할 수 있으면 <strong>Commit directly to the main branch</strong>를 선택합니다.</div></li><li><span aria-hidden="true">2</span><div>초록색 <strong>Commit changes</strong>를 누릅니다. 다시 <strong>Code</strong>를 열어 첫 화면에 <code>index.html</code>과 <code>README.md</code>가 나란히 있는지 확인합니다.</div></li></ol>
+</figure>
+<p>직접 커밋할 수 없고 변경 제안만 가능한 저장소라면 기본 브랜치에 반영됐는지 강사와 함께 확인합니다.</p>
+<h3>업로드 직후 비교할 두 경로</h3>
+<div class="tablebox"><table><thead><tr><th>저장소에서 보이는 위치</th><th>해석</th></tr></thead><tbody>
+<tr><td><code>cookie-lab / index.html</code></td><td>저장소 바로 안에 첫 화면이 있습니다. 현재 수업의 기준입니다.</td></tr>
+<tr><td><code>cookie-lab / cookie-lab / index.html</code></td><td>폴더가 한 겹 더 생겼습니다. Code 첫 화면으로 돌아가 파일만 다시 올립니다.</td></tr>
+</tbody></table></div>
+<p>이제 <a href="#vercel">Vercel 배포</a>와 <a href="#pages">GitHub Pages 배포</a> 중 가능한 경로 한 곳만 진행합니다.</p>
+<p class="reference"><a href="https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository" target="_blank" rel="noopener noreferrer">공식 안내 · GitHub에 파일 올리기</a></p>
+ <p class="test"><strong>핵심 확인</strong>GitHub에서 파일을 눌러 코드가 보인다면 업로드는 성공입니다. 친구에게 보낼 방문자 주소는 다음 단계에서 생깁니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="vercel"><h2><span>06</span>기본 경로 · Vercel로 배포하기</h2>
+ <p class="opening">Vercel은 연결한 저장소의 파일을 가져와 웹으로 전달합니다. 저장소를 가져오는 작업은 Import, 방문자가 볼 버전을 만드는 작업은 Deploy라고 표시됩니다.</p><p>Vercel을 처음 사용한다면 먼저 <a href="#connect">03 가입과 GitHub 연결</a>을 확인하세요. 여기에 보이는 <code>hosting-vercel</code>은 사례입니다. 여러분은 직접 만든 저장소를 선택합니다.</p>
+<figure class="walk" id="shot-import">
+<figcaption><h3>목록에서 내 작품 가져오기</h3><a href="#credit-hugo" class="byline" aria-label="목록에서 내 작품 가져오기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:600px">
+<img src="assets/guide/import.png" width="485" height="234" loading="lazy" alt="목록에서 내 작품 가져오기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:50.5155%;top:30.3419%;width:44.7423%;height:17.9487%"><b>1</b></span><span aria-hidden="true" class="pin lm" style="left:77.5258%;top:61.9658%;width:14.0206%;height:13.6752%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><a href="https://vercel.com/new" target="_blank" rel="noopener noreferrer">New Project</a>의 <strong>Import Git Repository</strong>에서 내 GitHub 계정을 고릅니다. 검색창에 수업 저장소 이름을 입력하세요.</div></li><li><span aria-hidden="true">2</span><div>내 저장소 이름 오른쪽의 <strong>Import</strong>를 누릅니다. 목록이 비었다면 <strong>Adjust GitHub App Permissions</strong> 또는 <a href="#shot-select-repo">저장소 선택 화면</a>에서 권한을 확인합니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-deploy">
+<figcaption><h3>한 파일로 만든 웹페이지 배포하기</h3><a href="#credit-hugo" class="byline" aria-label="한 파일로 만든 웹페이지 배포하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:695px">
+<img src="assets/guide/deploy.png" width="670" height="489" loading="lazy" alt="한 파일로 만든 웹페이지 배포하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm" style="left:52.9851%;top:9.2025%;width:43.8806%;height:8.5890%"><b>1</b></span><span aria-hidden="true" class="pin tr" style="left:3.4328%;top:33.7423%;width:93.4328%;height:8.5890%"><b>2</b></span><span aria-hidden="true" class="pin tr" style="left:3.4328%;top:51.7382%;width:82.9851%;height:8.5890%"><b>3</b></span><span aria-hidden="true" class="pin tl" style="left:3.5821%;top:87.3211%;width:93.1343%;height:8.1800%"><b>4</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Project Name</strong>을 확인합니다. 이 이름이 공개 주소에 들어갈 수 있으니 개인정보는 넣지 않습니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Framework Preset</strong>에서 <strong>Other</strong>를 선택합니다.</div></li><li><span aria-hidden="true">3</span><div><strong>Root Directory</strong>는 저장소 맨 위를 뜻하는 <code>./</code>로 둡니다. 다른 파일을 빌드할 필요가 없습니다.</div></li><li><span aria-hidden="true">4</span><div>아래 설정표와 비교하고 <strong>Deploy</strong>를 한 번 누릅니다. <strong>Building</strong>이 보이면 완료될 때까지 기다립니다.</div></li></ol>
+</figure>
+<h3>배포 전 설정표</h3>
+<div class="tablebox"><table><thead><tr><th>설정</th><th>수업용 HTML 한 파일의 값</th><th>뜻</th></tr></thead><tbody>
+<tr><td>Framework Preset</td><td>Other</td><td>특정 프레임워크가 필요 없습니다.</td></tr>
+<tr><td>Root Directory</td><td>기본값 <code>./</code></td><td>저장소 맨 위에서 시작합니다.</td></tr>
+<tr><td>Build Command</td><td>빈 값</td><td>명령이 들어 있다면 Override를 켜고 비웁니다. 별도 변환 과정이 없습니다.</td></tr>
+<tr><td>Output Directory</td><td>기본값 유지</td><td>이 예시에는 public 폴더가 없어 최상위 파일이 사용됩니다.</td></tr>
+</tbody></table></div>
+<figure class="walk" id="shot-dashboard">
+<figcaption><h3>배포 완료 화면에서 대시보드로 이동하기</h3><a href="#credit-hugo" class="byline" aria-label="배포 완료 화면에서 대시보드로 이동하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:690px">
+<img src="assets/guide/dashboard.png" width="666" height="140" loading="lazy" alt="배포 완료 화면에서 대시보드로 이동하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:3.3033%;top:55.7143%;width:93.6937%;height:28.5714%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>축하 화면이 나오면 맨 아래 <strong>Continue to Dashboard</strong>를 누릅니다. 이미 프로젝트 화면이 열렸다면 다음으로 넘어갑니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-address">
+<figcaption><h3>배포 상태와 방문자 주소 확인하기</h3><a href="#credit-hugo" class="byline" aria-label="배포 상태와 방문자 주소 확인하기 이미지 출처 Hugo Docs">Hugo Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:600px">
+<img src="assets/guide/address.png" width="442" height="212" loading="lazy" alt="배포 상태와 방문자 주소 확인하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm" style="left:4.0724%;top:78.3019%;width:16.0633%;height:12.7358%"><b>1</b></span><span aria-hidden="true" class="pin rm" style="left:4.0724%;top:47.6415%;width:51.5837%;height:12.7358%"><b>2</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Status</strong>가 초록색 <strong>Ready</strong>인지 확인합니다.</div></li><li><span aria-hidden="true">2</span><div><strong>Domains</strong> 아래 주소를 열고 새 탭 주소창에서 <code>…vercel.app</code> 링크를 복사합니다. 그림의 주소는 예시입니다. 위쪽의 긴 Deployment 주소와 구분하세요.</div></li></ol>
+</figure>
+<p>주소가 열리면 <a href="#update">08 수정과 점검</a>으로 이동합니다. GitHub Pages에 또 게시할 필요는 없습니다.</p>
+<p>프로젝트 설정 화면이나 임시 미리보기 주소를 복사하면 짝에게 로그인 화면이 보일 수 있습니다. 새 시크릿 창에서 운영 주소를 열고 첫 화면과 버튼을 확인합니다. 접근 제한이 학교 방침이라면 임의로 해제하지 않습니다.</p>
+<p>접속·인증이 계속 막히면 Vercel에서 새 프로젝트를 여러 번 만들 필요가 없습니다. <a href="#pages">같은 저장소를 Pages에서 게시</a>합니다.</p>
+<p class="reference"><a href="https://vercel.com/docs/getting-started-with-vercel" target="_blank" rel="noopener noreferrer">공식 안내 · 대시보드 배포</a> · <a href="https://vercel.com/docs/builds/configure-a-build" target="_blank" rel="noopener noreferrer">정적 사이트 설정</a></p>
+ <p class="test"><strong>핵심 확인</strong>Ready는 배포 절차가 끝났다는 뜻입니다. 실제로 손님이 쓸 수 있는지는 다른 브라우저에서 페이지와 핵심 동작까지 시험해야 합니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="pages"><h2><span>07</span>대체 경로 · GitHub Pages로 배포하기</h2>
+ <p class="opening">GitHub Pages는 저장소의 HTML·CSS·JavaScript를 웹 주소로 제공하는 정적 호스팅 서비스입니다. Vercel의 가입·접속·연결이 어렵다면 같은 파일로 이 경로를 사용합니다. Pages를 사용할 수 있는 공개 저장소라면 추가 가입이나 두 번째 업로드가 필요하지 않습니다.</p><h3>시작 조건</h3>
+<p>GitHub Free에서는 공개 저장소가 필요합니다. <strong>처음부터 공개 가능한 수업용 파일만</strong> 사용하세요. 비공개 저장소를 그대로 공개로 바꾸면 과거 변경 이력도 공개됩니다. 허락 없이 공개 범위를 바꾸지 말고, 필요하다면 검토한 <code>index.html</code>만 새 수업용 공개 저장소에 올립니다. 실제 거래·결제나 고객 정보 수집은 하지 않습니다.</p>
+<p><a href="#upload">05 업로드</a>를 마쳤다면 내 GitHub 저장소의 <strong>Code</strong> 첫 화면을 엽니다. 학생의 작품 파일 <code>index.html</code>이 보여야 합니다.</p>
+<figure class="walk" id="shot-settings">
+<figcaption><h3>저장소 오른쪽 위 설정 열기</h3><a href="#credit-gh" class="byline" aria-label="저장소 오른쪽 위 설정 열기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:630px">
+<img src="assets/guide/settings.png" width="576" height="140" loading="lazy" alt="저장소 오른쪽 위 설정 열기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl original" style="left:69.7917%;top:57.1429%;width:27.7778%;height:38.5714%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>내 작품의 저장소에서 톱니바퀴가 있는 <strong>Settings</strong> 탭을 엽니다. 프로필 설정과 구분하세요. 화면이 좁으면 탭 끝의 더보기 메뉴를 확인합니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-pages-source">
+<figcaption><h3>왼쪽 Pages에서 게시 방식 정하기</h3><a href="#credit-stack" class="byline" aria-label="왼쪽 Pages에서 게시 방식 정하기 이미지 출처 rrchtr">rrchtr</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:745px">
+<img src="assets/guide/pages-source.png" width="648" height="289" loading="lazy" alt="왼쪽 Pages에서 게시 방식 정하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin rm" style="left:1.0802%;top:45.6747%;width:18.0556%;height:11.7647%"><b>1</b></span><span aria-hidden="true" class="pin rm" style="left:50.6173%;top:33.2180%;width:27.7778%;height:11.0727%"><b>2</b></span><span aria-hidden="true" class="pin rm" style="left:52.3148%;top:74.3945%;width:28.0864%;height:11.4187%"><b>3</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>왼쪽 <strong>Code and automation</strong> 목록에서 <strong>Pages</strong>를 선택합니다.</div></li><li><span aria-hidden="true">2</span><div>오른쪽 <strong>Build and deployment → Source</strong> 아래의 메뉴를 엽니다.</div></li><li><span aria-hidden="true">3</span><div><strong>Deploy from a branch</strong>를 선택합니다. 이미 이 값이면 그대로 두세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-branch">
+<figcaption><h3>처음에 None으로 보이는 경우</h3><a href="#credit-gh" class="byline" aria-label="처음에 None으로 보이는 경우 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:310px">
+<img src="assets/guide/branch.png" width="560" height="152" loading="lazy" alt="처음에 None으로 보이는 경우 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl original" style="left:3.2143%;top:15.7895%;width:46.7857%;height:75.6579%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Branch</strong> 아래 <strong>None</strong>을 열어 <code>main</code>을 선택합니다. 목록이 비어 있으면 <a href="#upload">05 파일 올리기</a>에서 첫 커밋을 마쳤는지 확인하세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-pages-save">
+<figcaption><h3>학생 작품을 게시할 폴더 정하기</h3><a href="#credit-gh" class="byline" aria-label="학생 작품을 게시할 폴더 정하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:550px">
+<img src="assets/guide/pages-save.png" width="945" height="159" loading="lazy" alt="학생 작품을 게시할 폴더 정하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl" style="left:2.3280%;top:22.0126%;width:30.7937%;height:60.3774%"><b>1</b></span><span aria-hidden="true" class="pin tl original" style="left:34.7090%;top:14.4654%;width:38.5185%;height:74.2138%"><b>2</b></span><span aria-hidden="true" class="pin tl" style="left:74.7090%;top:22.0126%;width:20.8466%;height:60.3774%"><b>3</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>첫 칸에 <strong>main</strong>이 표시되는지 확인합니다.</div></li><li><span aria-hidden="true">2</span><div><code>index.html</code>이 저장소 맨 위에 있는 학생 작품은 <strong>/(root)</strong>를 선택합니다.</div></li><li><span aria-hidden="true">3</span><div>오른쪽 <strong>Save</strong>를 누릅니다. 그림은 이미 저장된 상태라 버튼이 회색입니다. 값이 맞고 저장된 상태라면 다시 누르지 않아도 됩니다.</div></li></ol>
+</figure>
+<h3>내 파일이 놓인 위치와 게시 폴더 비교하기</h3>
+<div class="tablebox"><table><thead><tr><th>게시할 것</th><th>저장소에 실제로 있는 파일</th><th>게시 폴더</th></tr></thead><tbody>
+<tr><td>학생의 작품</td><td><code>index.html</code></td><td><strong>/(root)</strong></td></tr>
+<tr><td>선생님의 교안 패키지</td><td><code>docs/index.html</code></td><td><strong>/docs</strong></td></tr>
+</tbody></table></div>
+<figure class="walk" id="shot-actions">
+<figcaption><h3>게시가 진행 중인지 확인하기</h3><a href="#credit-gh" class="byline" aria-label="게시가 진행 중인지 확인하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:710px">
+<img src="assets/guide/actions.png" width="1242" height="186" loading="lazy" alt="게시가 진행 중인지 확인하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin tl original" style="left:83.7359%;top:59.1398%;width:14.8148%;height:35.4839%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>상단 <strong>Actions</strong>에서 최신 Pages 작업이 성공했는지 확인합니다. 반영에는 최대 10분이 걸릴 수 있습니다. 기다리는 동안 내 컴퓨터에서 작품을 시험하세요.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-visit">
+<figcaption><h3>Visit site에서 방문자 주소 확인하기</h3><a href="#credit-gh" class="byline" aria-label="Visit site에서 방문자 주소 확인하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:760px">
+<img src="assets/guide/visit.png" width="1600" height="192" loading="lazy" alt="Visit site에서 방문자 주소 확인하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm original" style="left:76.7500%;top:25.0000%;width:15.1875%;height:44.2708%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Settings → Pages</strong>로 돌아옵니다. <strong>Your site is live at</strong> 옆 <strong>Visit site</strong>를 누르고 열린 탭의 주소를 복사합니다. 시크릿 창에서 열어 친구도 첫 화면을 볼 수 있는지 확인합니다.</div></li></ol>
+</figure>
+<h3>프로젝트 주소를 읽는 법</h3>
+<p>사용자명이 <code>demo-user</code>, 저장소가 <code>cookie-lab</code>이면 기본 주소 형식은 <code>https://demo-user.github.io/cookie-lab/</code>입니다. 이 예시를 그대로 보내지 말고 본인의 Visit site 결과를 씁니다. 내 계정의 다른 프로젝트와 구분하려면 끝에 저장소 이름이 필요합니다.</p>
+<p>정적 사이트에서도 브라우저 안의 계산과 외부 설문으로 가는 링크는 동작합니다. 모두의 주문을 한 표에 쓰려면 별도의 저장 프로그램이 필요합니다.</p>
+<p class="reference"><a href="https://docs.github.com/ko/pages/getting-started-with-github-pages/creating-a-github-pages-site" target="_blank" rel="noopener noreferrer">공식 안내 · Pages 만들기</a> · <a href="https://docs.github.com/ko/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank" rel="noopener noreferrer">게시 원본 설정</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" target="_blank" rel="noopener noreferrer">이용 범위</a></p>
+ <p class="test"><strong>핵심 확인</strong>GitHub Pages에서 404가 나오면 첫 파일의 위치, index.html의 철자, main과 게시 폴더의 짝, 배포 완료 여부를 순서대로 봅니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="reading " id="update"><h2><span>08</span>수정한 내용을 같은 주소에 반영하기</h2>
+ <p class="opening">메모장에서 내용을 고쳐도 이미 게시된 주소는 바뀌지 않습니다. 저장소에 다음 버전을 기록하면 Vercel이나 GitHub Pages가 그 버전으로 배포를 다시 진행합니다.</p><p>컴퓨터에 원본을 따로 보관하고 수정한 파일을 브라우저로 먼저 시험합니다. 실습용 연결 주소를 넣을 때는 공개해도 되는지 확인합니다.</p>
+<figure class="walk" id="shot-edit">
+<figcaption><h3>index.html을 열어 연필 선택하기</h3><a href="#credit-gh" class="byline" aria-label="index.html을 열어 연필 선택하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:530px">
+<img src="assets/guide/edit.png" width="726" height="175" loading="lazy" alt="index.html을 열어 연필 선택하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin lm original" style="left:66.9421%;top:16.0000%;width:11.8457%;height:45.7143%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div>내 저장소에서 <strong>Code → main → index.html</strong>을 엽니다. 오른쪽 <strong>Edit this file</strong> 연필 아이콘을 누르고 편집 영역의 원문을 새 HTML 전체로 교체합니다.</div></li></ol>
+</figure>
+<figure class="walk" id="shot-recommit">
+<figcaption><h3>수정한 버전으로 갱신하기</h3><a href="#credit-gh" class="byline" aria-label="수정한 버전으로 갱신하기 이미지 출처 GitHub Docs">GitHub Docs</a></figcaption>
+<div class="stage"><div class="snap" style="max-width:480px">
+<img src="assets/guide/recommit.png" width="702" height="207" loading="lazy" alt="수정한 버전으로 갱신하기 화면. 아래 번호 순서로 표시된 메뉴를 확인하세요.">
+<span aria-hidden="true" class="pin bl original" style="left:51.8519%;top:6.2802%;width:47.0085%;height:46.3768%"><b>1</b></span></div></div>
+<ol class="calls" role="list"><li><span aria-hidden="true">1</span><div><strong>Commit changes…</strong>를 누릅니다. 확인 창에서 ‘장르 투표 링크 연결’처럼 변경 이유를 적고 <a href="#shot-commit">main에 커밋</a>합니다.</div></li></ol>
+</figure>
+<p>Vercel에서는 <strong>Deployments</strong>의 최신 운영 배포를, Pages에서는 <a href="#shot-actions">Actions의 최신 게시 작업</a>을 확인합니다. 완료되면 기존 방문자 주소를 새로고침하고 바꾼 부분을 찾아보세요.</p>
+<h3>화면에 나타난 증상으로 원인 찾기</h3>
+<div class="tablebox"><table><thead><tr><th>증상</th><th>확인 순서</th></tr></thead><tbody>
+<tr><th>인증 메일이 안 와요.</th><td>가입한 계정, 스팸함, 메일 재전송을 확인합니다. 학교 정책으로 막히면 선생님과 파일로 확인합니다.</td></tr>
+<tr><th>Vercel에 저장소가 없어요.</th><td>GitHub 사용자명과 앱 설치 범위를 봅니다. 계속 안 되면 Pages를 사용합니다.</td></tr>
+<tr><th>Pages에 main이 없어요.</th><td>저장소에 첫 커밋이 있는지, 브랜치 이름이 무엇인지 확인합니다. README나 첫 파일을 저장해야 브랜치가 생깁니다.</td></tr>
+<tr><th>코드나 설명문만 보여요.</th><td>저장소 링크를 보냈는지 확인합니다. 방문 주소라면 index.html의 파일명, 확장명, 대소문자와 게시 폴더를 확인합니다.</td></tr>
+<tr><th>글자가 그대로예요.</th><td>main의 파일 내용, 최신 작업의 성공 여부, 지금 열어 둔 주소를 확인하고 강력 새로고침합니다.</td></tr>
+<tr><th>버튼은 보이는데 응답이 없어요.</th><td>설문 게시와 응답 권한 또는 시트의 ‘주문’ 탭을 확인합니다. 버튼이 보인다는 사실만으로 제출 성공을 판단할 수 없습니다.</td></tr>
+</tbody></table></div>
+<p>공용 컴퓨터에서는 저장한 작업을 챙긴 뒤 GitHub, Vercel, Google에서 로그아웃합니다. 친구에게는 작품의 방문자 주소만 공유합니다.</p>
+<p class="reference"><a href="https://docs.github.com/ko/repositories/working-with-files/managing-files/editing-files" target="_blank" rel="noopener noreferrer">공식 안내 · 파일 수정</a> · <a href="https://vercel.com/docs/deployments/environments" target="_blank" rel="noopener noreferrer">배포 환경</a></p>
+ <p class="test"><strong>핵심 확인</strong>완료 기준은 세 가지입니다. 다른 기기에서 새 버전이 열리고, 사용자가 목적을 달성하며, 기록해야 하는 결과가 실제로 남습니다.</p><a href="#routes" class="route-link">배포 순서로 돌아가기 ↑</a></section><section class="credits" id="credits"><h2>화면 출처와 이용 조건</h2>
+<p>수업에 필요한 영역을 발췌하고 클릭 위치와 순서를 웹 교안에 표시했습니다. 화면 속 계정, 프로젝트, 주소는 설명용 예시입니다. 각 자료의 이용 조건은 해당 캡처와 그 위에 추가한 표시에 적용됩니다.</p>
+<ul>
+<li id="credit-clim"><a href="https://climweb.readthedocs.io/en/latest/_docs/Climweb-Translations-Contribution-Guide.html" target="_blank" rel="noopener noreferrer">ClimWeb 기여 안내</a> · GitHub 가입. WMO Regional Office for Africa · <a href="assets/guide/CLIMWEB-LICENSE.txt">MIT</a></li>
+<li id="credit-gh">GitHub, Inc. 및 기여자 · GitHub Docs · <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository" target="_blank" rel="noopener noreferrer">저장소</a>, <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository" target="_blank" rel="noopener noreferrer">업로드</a>, <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files" target="_blank" rel="noopener noreferrer">수정</a>, <a href="https://github.com/github/docs/blob/main/assets/images/help/discussions/public-repo-settings-global-nav-update.png" target="_blank" rel="noopener noreferrer">설정</a>, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank" rel="noopener noreferrer">게시 설정</a>, <a href="https://docs.github.com/en/actions/how-tos/monitor-workflows/view-workflow-run-history" target="_blank" rel="noopener noreferrer">Actions</a>, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#viewing-your-published-site" target="_blank" rel="noopener noreferrer">Visit site</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></li>
+<li id="credit-intro"><a href="https://intro2r.com/setting-up-a-project-in-rstudio.html" target="_blank" rel="noopener noreferrer">An Introduction to R §9.5</a> · 저장소 설정과 커밋. Alex Douglas, Deon Roos, Francesca Mancini, Ana Couto, David Lusseau · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+<li id="credit-live"><a href="https://vercel.com/signup" target="_blank" rel="noopener noreferrer">Vercel 가입 화면</a> · 이 교안을 위해 직접 캡처했습니다.</li>
+<li id="credit-hugo"><a href="https://gohugo.io/host-and-deploy/deploy-to-vercel/" target="_blank" rel="noopener noreferrer">Deploy to Vercel</a> · 연결 권한, 배포, 운영 주소. The Hugo Authors · <a href="assets/guide/HUGO-LICENSE.txt">Apache 2.0</a></li>
+<li id="credit-win"><a href="https://code2care.org/tutorial/create-a-website-webpage-using-html-on-windows-notepad/" target="_blank" rel="noopener noreferrer">Code2care · Windows Notepad</a>의 다른 이름으로 저장 화면 중 파일 형식과 인코딩 설정 부분을 인용했습니다.</li>
+<li id="credit-cb"><a href="https://github.com/CollectionBuilder/cb-docs/blob/main/assets/images/upload-metadata.gif" target="_blank" rel="noopener noreferrer">CollectionBuilder 파일 업로드 시연</a> · University of Idaho Library Digital Initiatives · 화면 일부 · <a href="assets/guide/collectionbuilder-license.txt">MIT</a></li>
+<li id="credit-stack"><a href="https://stackoverflow.com/a/76960283" target="_blank" rel="noopener noreferrer">Stack Overflow · rrchtr</a> · Pages의 Source 선택 메뉴 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></li>
+</ul></section><div class="end"><a href="#top">맨 위로</a><a href="index.html">수업 홈으로 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article></div></main>
+<footer class="wrap"><b>IT경영과 실습실</b><span>수업용 가상 사례</span><a href="#top">맨 위로</a></footer>
+</body></html>

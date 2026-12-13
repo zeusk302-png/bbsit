@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>파동 | 교내 밴드부 축제 공연</title>
+  <style>
+    /* 1. 아래 색을 바꿔서 우리 동아리의 포스터를 만들어 보세요. */
+    :root {
+      --blue: #203dcc;
+      --paper: #fff9ef;
+      --yellow: #ffe14e;
+      --ink: #17182c;
+      --red: #fa5839;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.65 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      letter-spacing: -.035em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    h1, h2, p, figure { margin: 0; }
+    h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); line-height: 1.35; letter-spacing: -.04em; }
+    a { color: inherit; text-underline-offset: .3em; }
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+    button { color: inherit; font: inherit; letter-spacing: inherit; cursor: pointer; }
+    [hidden] { display: none !important; }
+    .wrap { max-width: 1120px; width: 88%; margin-inline: auto; }
+    header, nav, .brand { display: flex; align-items: center; }
+    header { min-height: 78px; justify-content: space-between; border-bottom: 1px solid #ffffff65; }
+    .brand { gap: .65em; font-weight: 800; font-size: 1.15rem; }
+    .brand svg { width: 40px; color: var(--yellow); }
+    nav { gap: clamp(1rem, 3vw, 2.5rem); }
+    nav a { text-decoration: none; font-weight: 700; padding: .7rem 0; }
+    nav a:hover { text-decoration: underline; }
+
+    .poster { background: var(--blue); color: var(--paper); }
+    .stage { display: grid; grid-template-columns: 47% 53%; align-items: center; padding-block: 36px; }
+    h1 {
+      font-size: clamp(4rem, 12vw, 6rem);
+      font-weight: 900;
+      letter-spacing: -.03em;
+      line-height: 1.16;
+      margin: .01em 0 .13em -.055em;
+      -webkit-text-stroke: .035em;
+    }
+    .intro { font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.6; }
+    .action {
+      display: inline-flex;
+      gap: 1.1rem;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--yellow);
+      padding: .85rem 1.45rem;
+      border-radius: 40px;
+      border: 0;
+      font-size: 1.1rem;
+      font-weight: 900;
+      margin-top: 1.6rem;
+    }
+    .action:hover { background: var(--paper); }
+    .action:focus-visible { outline-color: var(--paper); }
+    .action svg { width: 1.25rem; }
+    #mode { margin-top: .8rem; font-size: .9rem; }
+    .art { display: block; width: 100%; color: var(--ink); }
+
+    .schedule { background: var(--yellow); }
+    .ticket { display: flex; align-items: center; gap: clamp(2rem, 5vw, 5rem); padding-block: 2rem; }
+    .ticket h2 { font-size: 1.15rem; }
+    .ticket small { font-size: .8rem; font-weight: 600; }
+    .event { flex: 1; display: flex; flex-wrap: wrap; gap: .55rem 2rem; justify-content: space-between; }
+    .event b { display: block; font-size: .9rem; margin-bottom: .1rem; }
+    .event span { display: block; line-height: 1.4; font-size: clamp(1.15rem, 2vw, 1.55rem); font-weight: 800; }
+    .event::before { content: ""; border-left: 2px dashed var(--ink); }
+    .practice { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; padding-block: clamp(3rem, 6vw, 5rem); }
+    .practice p:not(.english) { margin: 1.15rem 0; font-size: 1.1rem; }
+    figcaption { font-size: .875rem; margin-top: .65rem; }
+    footer { border-top: 1px solid #17182c55; padding: 1.4rem 0; font-size: .9rem; }
+
+    dialog {
+      width: min(92%, 440px);
+      padding: clamp(1.2rem, 4vw, 2rem);
+      border: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border-radius: 18px;
+    }
+    dialog::backdrop { background: #111329ad; }
+    .dialog-top { display: flex; align-items: center; justify-content: space-between; color: var(--blue); font-weight: 800; }
+    .close { width: 44px; height: 44px; border: none; background: transparent; font-size: 1.7rem; line-height: 1; }
+    dialog h2 { font-size: 1.5rem; margin: .7rem 0; }
+    dialog p { font-size: .97rem; }
+    fieldset { padding: 0; border: 0; margin: 1.1rem 0 0; }
+    legend { padding: 0 0 .3rem; font-size: .9rem; }
+    label { display: flex; align-items: center; gap: .65rem; padding: .65rem .2rem; border-bottom: 1px solid #17182c36; cursor: pointer; }
+    input { width: 1.2rem; height: 1.2rem; margin: 0; accent-color: var(--blue); }
+    label:has(:checked) { font-weight: 800; color: var(--blue); }
+    dialog .action { color: white; background: var(--blue); width: 100%; }
+    dialog .action:hover { background: var(--ink); }
+    dialog .action:focus-visible { outline-color: var(--blue); }
+    #choice { color: var(--blue); }
+    @media (max-width: 820px) {
+      .ticket { display: block; padding-block: 1.5rem; }
+      .ticket h2 { display: inline; margin-right: .4rem; }
+      .event { border-top: 1px dashed var(--ink); padding-top: 1rem; margin-top: 1rem; gap: 1rem 1.3rem; }
+      .event::before { display: none; }
+    }
+    @media (max-width: 680px) {
+      header { min-height: 65px; }
+      .brand { font-size: 1rem; gap: .4rem; }
+      .brand svg { width: 30px; }
+      nav { font-size: .9rem; }
+      .stage { grid-template-columns: 1fr; padding: 2rem 0 1.3rem; gap: .5rem; }
+      .stage .art { width: min(95%, 355px); justify-self: center; }
+      .intro { font-size: 1.05rem; }
+      .action { font-size: 1rem; margin-top: 1.15rem; }
+      .practice { grid-template-columns: 1fr; gap: 1.6rem; }
+      .practice figure { order: 2; }
+    }
+    @media (max-width: 480px) {
+      .event { display: grid; grid-template-columns: 1.2fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="poster">
+      <header class="wrap">
+        <div class="brand">
+          <svg viewBox="0 0 42 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 15v3 M10 9v14 M17 3v26 M24 11v10 M31 6v20 M38 14v5"/>
+          </svg>
+          교내 밴드부
+        </div>
+        <nav aria-label="동아리 소개">
+          <a href="#schedule">공연 일정</a>
+          <a href="#practice">연습실</a>
+        </nav>
+      </header>
+      <!-- 2. 동아리 이름과 소개 문구를 바꿔 보세요. -->
+      <div class="stage wrap">
+        <div>
+          <h1>파동</h1>
+          <p class="intro">방과 후 음악실에서 만나는 우리.<br>마지막 곡의 장르를 골라 주세요!</p>
+          <button class="action" id="vote" type="button" aria-haspopup="dialog">
+            공연 장르 투표하기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 12h17m-8-8 8 8-8 8"/></svg>
+          </button>
+          <a class="action" id="live" target="_blank" rel="noopener noreferrer" hidden>
+            공연 장르 투표하기 <span aria-hidden="true">↗</span>
+          </a>
+          <p id="mode">연습용 투표예요. 응답은 저장하거나 보내지 않아요.</p>
+          <noscript>투표를 연습하려면 브라우저의 자바스크립트를 켜 주세요.</noscript>
+        </div>
+
+        <!-- 외부 사진 없이 직접 그린 레코드판입니다. -->
+        <svg class="art" viewBox="0 0 620 500" role="img" aria-label="노란 앨범 재킷에서 꺼낸 파동의 레코드판">
+          <defs>
+            <linearGradient id="vinyl" x1="0" x2="1" y1="1" y2="0">
+              <stop stop-color="#111223"/>
+              <stop offset=".39" stop-color="#16162d"/>
+              <stop offset=".5" stop-color="#343449"/>
+              <stop offset=".59" stop-color="#16162d"/>
+              <stop offset="1" stop-color="#10101c"/>
+            </linearGradient>
+            <path id="spark" d="M0-40Q4-4 33 0Q4 4 0 40Q-4 4-33 0Q-4-4 0-40"/>
+            <g id="grooves" fill="none" stroke="#fff9ef" stroke-width="1">
+              <circle r="102"/><circle r="107"/><circle r="112"/><circle r="117"/>
+              <circle r="122"/><circle r="127"/><circle r="132"/><circle r="137"/>
+              <circle r="150"/><circle r="155"/><circle r="160"/><circle r="165"/>
+              <circle r="170"/><circle r="175"/><circle r="180"/><circle r="185"/>
+            </g>
+          </defs>
+          <g transform="translate(252 245) rotate(-12)">
+            <rect x="-185" y="-185" width="370" height="370" fill="var(--yellow)"/>
+            <path d="M-185-60 44-185h141v97L-185 118z" fill="var(--red)"/>
+            <path d="M-185 141 185-70v36l-370 211z" fill="var(--blue)"/>
+            <text x="-161" y="-123" fill="currentColor" font-family="sans-serif" font-size="45" font-weight="900" letter-spacing="-2">WAVE</text>
+            <circle cx="-112" cy="15" r="51" fill="var(--paper)"/>
+            <path d="M-144 14v3m16-20v37m16-50v61m16-44v27m16-18v8" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(384 267) rotate(16)">
+            <circle r="205" fill="url(#vinyl)"/>
+            <circle r="199" fill="none" stroke="#494966" stroke-width="2"/>
+            <use href="#grooves" opacity=".18"/>
+            <circle r="83" fill="var(--red)"/>
+            <circle r="76" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <text x="0" y="-25" text-anchor="middle" font-family="sans-serif" font-size="35" font-weight="900" fill="currentColor" letter-spacing="-2">WAVE</text>
+            <path d="M-76 0h152" stroke="currentColor" stroke-width="2"/>
+            <circle r="9" fill="var(--yellow)" stroke="currentColor" stroke-width="3"/>
+            <text x="0" y="36" text-anchor="middle" font-family="sans-serif" fill="currentColor" font-size="17" font-weight="900" letter-spacing="2">SIDE A</text>
+          </g>
+          <use href="#spark" fill="var(--paper)" transform="translate(537 95) scale(1.5)"/>
+          <use href="#spark" fill="var(--yellow)" transform="translate(585 48) scale(.65)"/>
+          <use href="#spark" fill="var(--paper)" transform="translate(61 390)"/>
+          <path d="M29 130l-17-21m43 3-8-36m36 22 8-30" fill="none" stroke="var(--paper)" stroke-linecap="round" stroke-width="8"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 3. 친구들이 확인할 공연 일정을 적으세요. -->
+    <section id="schedule" class="schedule">
+      <div class="wrap ticket">
+        <div><h2>공연 일정</h2><small>가상 행사 예시</small></div>
+        <div class="event">
+          <div><b>행사</b><span>학교 축제</span></div>
+          <div><b>시작</b><span>오후 4시</span></div>
+          <div><b>장소</b><span>학교 강당</span></div>
+          <div><b>입장료</b><span>무료</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice" class="practice wrap">
+      <figure>
+        <!-- 4. 연습 사진 자리입니다. 직접 찍은 악기 사진을 쓸 때 아래 svg 전체를 img로 바꿔 보세요. -->
+        <svg class="art" viewBox="0 0 520 310" role="img" aria-label="연습실 창가에 놓인 앰프와 건반, 마이크 그림">
+          <defs>
+            <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse">
+              <circle cx="4" cy="4" r="2.5" fill="#5d6081"/>
+            </pattern>
+            <g id="octave">
+              <path d="M0 0h140v90H0Z" fill="var(--paper)" stroke="currentColor"/>
+              <path d="M20 0v90M40 0v90M60 0v90M80 0v90M100 0v90M120 0v90" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 0v48M40 0v48M80 0v48M100 0v48M120 0v48" stroke="currentColor" stroke-width="13"/>
+            </g>
+          </defs>
+          <rect width="520" height="310" fill="#a6c1fc"/>
+          <path d="M0 0H321L0 236Z" fill="var(--yellow)"/>
+          <path d="M196 0v116m-196-62h260" stroke="var(--paper)" stroke-width="12"/>
+          <path d="M0 224h520v86H0Z" fill="var(--blue)"/>
+          <rect x="37" y="101" width="237" height="161" rx="13" fill="currentColor"/>
+          <rect x="50" y="148" width="211" height="101" rx="5" fill="url(#mesh)"/>
+          <path d="M122 101V88h64v13" stroke="currentColor" stroke-width="10" fill="none"/>
+          <path d="M53 126h203" stroke="var(--red)" stroke-width="23"/>
+          <g fill="currentColor"><circle cx="68" cy="126" r="7"/><circle cx="91" cy="126" r="7"/><circle cx="114" cy="126" r="7"/></g>
+          <circle cx="242" cy="126" r="5" fill="var(--yellow)"/>
+          <path d="M353 116v125m-35 7 35-37 34 37" stroke="currentColor" stroke-width="10" fill="none"/>
+          <path d="M402 87c87-49 122 66 71 118" stroke="currentColor" stroke-width="5" fill="none"/>
+          <g transform="translate(321 118) rotate(-22)">
+            <path d="M0-21 101-11v22L0 21Z" fill="currentColor"/>
+            <circle r="33" fill="var(--paper)" stroke="currentColor" stroke-width="7"/>
+            <circle r="28" fill="url(#mesh)"/>
+            <path d="M0-32V32" stroke="currentColor" stroke-width="8"/>
+          </g>
+          <path d="M270 95l-25-9m42-8-11-24m38 13 6-26" stroke="var(--red)" stroke-width="8" stroke-linecap="round"/>
+          <g transform="translate(127 267) rotate(-10)">
+            <rect x="-21" y="-27" width="460" height="130" rx="8" fill="currentColor"/>
+            <use href="#octave"/><use href="#octave" x="140"/><use href="#octave" x="280"/>
+            <path d="M0-13h27m9 0h27m9 0h27" stroke="var(--red)" stroke-width="10"/>
+          </g>
+        </svg>
+        <figcaption>연습 사진 자리 · 직접 그린 음악실 풍경</figcaption>
+      </figure>
+      <div>
+        <h2>방과 후, 음악실에서</h2>
+        <p>파동은 보컬, 기타, 베이스, 건반, 드럼이 함께 연주하는 교내 밴드예요. 각자 좋아하는 노래를 한 곡씩 가져와 다 같이 합주해요.</p>
+        <p>이번 축제 공연은 여러분이 고른 장르의 곡으로 마무리할 거예요.</p>
+        <a href="#vote" id="back">투표하러 올라가기 ↑</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">IT경영과 수업용 예시입니다. 파동은 가상의 동아리입니다.</footer>
+
+  <!-- 5. 연습용 투표의 질문과 보기를 바꿔 보세요. -->
+  <dialog id="poll" aria-labelledby="question">
+    <div class="dialog-top">
+      <span>연습용 투표</span>
+      <button type="button" class="close" aria-label="닫기">×</button>
+    </div>
+    <h2 id="question">다음 공연에서 듣고 싶은 음악은?</h2>
+    <form id="practice-form" autocomplete="off">
+      <p>이 화면에서만 결과를 확인해요. 응답은 저장하거나 전송하지 않아요.</p>
+      <fieldset>
+        <legend>한 가지만 선택하세요.</legend>
+        <label><input type="radio" name="genre" required>록</label>
+        <label><input type="radio" name="genre">K-POP</label>
+        <label><input type="radio" name="genre">발라드</label>
+        <label><input type="radio" name="genre">재즈</label>
+      </fieldset>
+      <button class="action" type="submit">투표 연습하기</button>
+    </form>
+    <div id="done" hidden>
+      <h2 tabindex="-1">내 선택은 <span id="choice"></span>!</h2>
+      <p>투표 연습을 마쳤어요. 실제 설문에는 응답이 전송되지 않았어요.</p>
+      <button class="action" id="again" type="button">다시 해 보기</button>
+    </div>
+  </dialog>
+
+  <script>
+    // 6. 따옴표 안에 Google 설문지의 '응답자 링크'를 붙여 넣으세요.
+    // 비워 두면 연습용 투표가 열립니다. 설문 편집 링크는 사용하지 마세요.
+    const FORM_URL = '';
+
+    const vote = document.querySelector('#vote');
+    const live = document.querySelector('#live');
+    const mode = document.querySelector('#mode');
+    const poll = document.querySelector('#poll');
+    const form = document.querySelector('#practice-form');
+    const done = document.querySelector('#done');
+    const choice = document.querySelector('#choice');
+
+    // 단축 링크 또는 응답용 viewform 주소만 허용합니다.
+    function isFormLink(text) {
+      try {
+        const url = new URL(text);
+        if (url.protocol !== 'https:' || url.username || url.password || url.port) return false;
+        if (url.hostname === 'forms.gle') return /^\/[\w-]{5,}\/?$/.test(url.pathname);
+        return url.hostname === 'docs.google.com'
+          && /^\/forms\/(?:u\/\d+\/)?d\/(?:e\/)?[\w-]+\/viewform\/?$/.test(url.pathname);
+      } catch {
+        return false;
+      }
+    }
+
+    if (isFormLink(FORM_URL)) {
+      live.href = FORM_URL.trim();
+      live.hidden = false;
+      vote.hidden = true;
+      mode.textContent = '새 탭의 Google 설문지에서 제출하면 실제 응답이 전송됩니다.';
+    } else if (FORM_URL.trim()) {
+      mode.textContent = '응답자 링크를 확인하세요. 지금은 연습용 투표만 열립니다.';
+    }
+
+    function resetPoll() {
+      form.reset();
+      choice.textContent = '';
+      done.hidden = true;
+      form.hidden = false;
+    }
+    vote.addEventListener('click', () => {
+      resetPoll();
+      poll.showModal();
+      form.querySelector('input').focus();
+    });
+    poll.querySelector('.close').addEventListener('click', () => poll.close());
+    poll.addEventListener('close', resetPoll);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const selected = form.querySelector('input:checked');
+      choice.textContent = selected.closest('label').textContent.trim();
+      form.hidden = true;
+      done.hidden = false;
+      done.querySelector('h2').focus();
+    });
+    document.querySelector('#again').addEventListener('click', () => {
+      resetPoll();
+      form.querySelector('input').focus();
+    });
+    document.querySelector('#back').href = live.hidden ? '#vote' : '#live';
+  </script>
+</body>
+</html>
