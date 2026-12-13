@@ -4,11 +4,70 @@
 <meta name="referrer" content="no-referrer"><meta name="description" content="IT경영과 웹서비스 수업 교안. 나의 웹서비스 만들기">
 <title>나의 웹서비스 만들기 | IT경영과 실습실</title>
 <link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="assets/style.css">
-</head><body class="shop" id="top">
+<style>
+.home-title{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.qr-link{display:inline-flex;align-items:center;gap:.54em;line-height:1.4;font-size:.97rem;font-weight:680;letter-spacing:-.02em;padding:.6em .9em;border-radius:9px;color:var(--dark);border:1px solid #d7cff6}
+.qr-link:hover{background:var(--soft)}
+.qr-link svg{width:1.15em;height:1.15em}
+#qr{display:none}
+#qr:target~*{display:none}
+#qr:target{display:grid;place-items:center;min-height:100vh;min-height:100svh;background:#f5f4ff;color:#191934;line-height:1.3}
+#qr .screen{width:min(90vw,155vh);padding:3vh 0}
+#qr .school,#qr .join,#qr .fallback,#qr .school span{display:flex;align-items:center;gap:1.2vw}
+#qr .school{justify-content:space-between;font-size:clamp(18px,2.2vw,50px);font-weight:750;letter-spacing:-.025em}
+#qr .school img{width:1.35em}
+#qr a{color:#5131bf}
+#qr a:hover{text-decoration:underline}
+#qr .back{font-size:clamp(15px,1.55vw,36px);font-weight:630}
+#qr .join{justify-content:space-between;margin:6vh 0}
+#qr h2{font-size:clamp(23px,min(3.7vw,6.2vh),80px);letter-spacing:-.045em;margin:0 0 .5em}
+#qr .join a{display:inline-block;white-space:nowrap;font-weight:830;line-height:1.14;font-size:min(8.25vw,14vh);letter-spacing:-.042em;border-bottom:.052em solid #baaff4}
+#qr .join a:hover{border-color:currentColor;text-decoration:none}
+#qr .join a span{color:#15162d}
+#qr p{font-size:clamp(18px,min(2.2vw,4vh),50px);margin:1.15em 0 0;line-height:1.5;color:#47475e}
+#qr figure{margin:0;text-align:center}
+#qr figure img{width:min(30vw,51vh);height:auto;box-shadow:0 5px 25px #170c4410;border-radius:5%}
+#qr figcaption{font-weight:660;font-size:clamp(18px,2vw,48px);margin-top:.5em}
+#qr .fallback{border-top:1px solid #cfcbe4;padding-top:1em;flex-wrap:wrap;color:#494664;font-size:clamp(16px,min(1.8vw,3.2vh),44px)}
+#qr .fallback a{font-weight:680}
+@media(max-width:620px){
+ .welcome:has(.home-title){display:flex;flex-direction:column}
+ .home-title{display:contents}
+ .qr-link{order:2;align-self:start;margin-top:.85em;font-size:.9rem;padding:.44em .75em}
+}
+@media(max-aspect-ratio:1/1){
+ #qr .screen{width:90vw}
+ #qr .join{flex-direction:column;align-items:start;gap:4vh;margin:4vh 0}
+ #qr .join a{font-size:12vw}
+ #qr figure{align-self:center}
+ #qr figure img{width:min(52vw,35vh)}
+ #qr h2{font-size:6vw}
+ #qr .school span{gap:7px}
+ #qr .school{flex-wrap:wrap}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #qr .screen{width:91vw}
+ #qr .join{margin:3vh 0}
+ #qr .join a{font-size:8.1vw}
+ #qr h2{font-size:3.55vw}
+ #qr p{font-size:2.45vw}
+ #qr figure img{width:min(29vw,44vh);margin:auto}
+ #qr figcaption{font-size:2.2vw}
+ #qr .fallback{font-size:2.3vw;padding-top:.7em}
+}
+</style></head><body class="shop" id="top"><section id="qr" aria-labelledby="qr-title" tabindex="-1">
+<div class="screen">
+<div class="school"><span><img alt="" src="assets/mark.svg">부산보건고 IT경영과</span><a class="back" href="#top">수업 홈으로 →</a></div>
+<div class="join"><div><h2 id="qr-title">브라우저 주소창에 입력하세요</h2>
+<a href="https://is.gd/gobbsit"><span>is.gd/</span>gobbsit</a>
+<p>모두 영문 소문자예요. <b>b</b>를 두 번 쓰세요.</p></div>
+<figure><img alt="IT경영과 수업 홈으로 연결되는 QR 코드" src="data:image/png;base64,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"><figcaption>휴대폰은 카메라로 스캔하세요</figcaption></figure></div>
+<div class="fallback">단축 주소가 열리지 않으면 <a href="https://zeusk302-png.github.io/bbsit/">zeusk302-png.github.io/bbsit</a></div>
+</div></section>
 <a class="skip" href="#main">본문으로 이동</a>
 <header id="bar"><div class="wrap top"><a class="brand" href="index.html"><img src="assets/mark.svg" width="36" height="36" alt="">IT경영과 실습실</a>
 <nav aria-label="주 메뉴"><a href="index.html" aria-current="page">수업 홈</a><a href="publish.html">가입과 배포</a><a href="library.html">참고 자료</a><a href="teacher.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H3ZM8 21l4-4 4 4M7 9h5m-5 4h9"/></svg>강사용 지도안</a></nav></div></header>
-<main class="wrap" id="main"><div class="welcome"><h1>나의 <span>웹서비스</span> 만들기</h1><p>아이디어를 웹페이지로 만들고, 친구의 주문과 투표가 데이터로 남는 과정을 배웁니다.</p></div>
+<main class="wrap" id="main"><div class="welcome"><div class="home-title"><h1>나의 <span>웹서비스</span> 만들기</h1><a class="qr-link" href="#qr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM14 14h3v3h-3zM21 13v4m-7 3v2m4-2h4"/></svg>접속 주소와 QR 코드</a></div><p>아이디어를 웹페이지로 만들고, 친구의 주문과 투표가 데이터로 남는 과정을 배웁니다.</p></div>
  <a class="startguide" href="publish.html"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/></svg><b>처음이라면</b></span><strong>화면으로 따라 하는 GitHub 가입과 Vercel·GitHub Pages 배포</strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
  <div class="catalog"><article class="course shop"><a class="cover" href="shop-1.html">
  <div class="cardmeta"><strong>2학년 심화</strong></div>
